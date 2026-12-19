@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramy Arfi — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<header><a class="brand" href="#accueil"><svg viewBox="0 0 42 36"><path fill="#b69aff" d="M1 32 17 4h16q13 4 1 17l6 11H29l-7-15h7l3-5h-9L11 32Z"/></svg>Ramy Arfi</a>
+<nav><a href="#accueil">Accueil</a><a href="#projets">Projets</a><a href="#profil">À propos</a></nav>
+<a class="pill" id="topLink" href="#contact">Me contacter <i data-icon="out"></i></a></header>
+<main id="accueil">
+<section class="hero">
+<div><small><b></b> Étudiant en informatique</small>
+<h1>Ramy Arfi<span>.</span></h1>
+<h2>Développeur · Python, Java, JavaScript & C</h2>
+<p>J’aime les mathématiques et les algorithmes. Ce qui me passionne dans l’intelligence artificielle, c’est de comprendre comment une machine apprend à partir d’exemples.</p>
+<div class="actions"><a class="pill primary" href="#projets">Voir mes projets <i data-icon="down"></i></a><a class="pill" href="#profil"><i data-icon="user"></i> À propos</a></div></div>
+<figure><canvas aria-label="Symbole π en 3D violet. Glisser pour le tourner." tabindex="0"></canvas>
+<figcaption><i data-icon="move"></i> Glisser pour tourner <button aria-label="Pause" id="pause"></button></figcaption></figure>
+</section>
+<section id="projets"><small>01 &nbsp; / &nbsp; Portfolio</small><h2>Projets sélectionnés<span>.</span></h2>
+<div class="grid">
+<article><div class="art"><svg viewBox="0 0 480 210">
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6" fill="currentColor"/></marker></defs>
+<g fill="none" stroke="currentColor" stroke-width="2" marker-end="url(#arrow)"><path d="M54 111H95"/><path d="M162 101Q240 40 310 101"/><path d="M310 128Q240 185 162 128"/><path d="M107 84C64 8 191 8 151 84"/><path d="M369 85C417 8 285 8 330 85"/></g>
+<g stroke="currentColor" stroke-width="2" fill="#302253"><circle cx="130" cy="111" r="34"/><circle cx="350" cy="111" r="39"/><circle cx="350" cy="111" r="33"/></g>
+<g text-anchor="middle" fill="white" font-size="21"><text x="130" y="118">q₀</text><text x="350" y="118">q₁</text><text x="235" y="56">1</text><text x="235" y="184">1</text><text x="130" y="59">0</text><text x="350" y="59">0</text></g></svg></div>
+<div class="info"><small>Python · automata-lib</small><h3>Automata</h3><p>Une extension pour parcourir, déterminiser et minimiser des automates finis. Suis le trajet d’un mot binaire, état par état.</p><button onclick="demo(0)">Tester un automate <i data-icon="out"></i></button></div></article>
+<article><div class="art blue"><svg viewBox="0 0 480 210" fill="#122842" stroke="currentColor" stroke-width="2"><g transform="rotate(-12 205 110)"><rect x="139" y="31" width="118" height="148" rx="9"/><path d="M160 65h75m-75 22h50m-50 22h80m-80 22h60"/></g><rect x="197" y="40" width="121" height="145" rx="10"/><path d="M218 65h79m-79 22h60m-60 22h80m-80 22h38m-38 22h60"/><circle cx="310" cy="110" r="42" stroke-width="6" fill="#246593" fill-opacity=".72"/><path d="m341 141 35 35" stroke-width="10" stroke-linecap="round"/></svg></div>
+<div class="info"><small>Java · Maven · Projet en équipe</small><h3>Enigma</h3><p>Un moteur de recherche documentaire. J’ai travaillé sur la pondération des termes, la recherche configurable et l’évaluation des requêtes.</p><button onclick="demo(1)">Explorer la recherche <i data-icon="out"></i></button></div></article>
+<article class="gift"><div class="art"><svg viewBox="0 0 480 210" fill="none" stroke="#ffd6e6" stroke-width="3"><g transform="rotate(-9 240 105)"><rect x="121" y="33" width="238" height="144" rx="17" fill="#853764"/><path d="M121 96H359M198 33V177M198 96C122 87 169 26 198 96C216 22 274 82 198 96L168 132M198 96L226 132"/><text x="249" y="152" stroke="none" fill="white" font-size="21">GiftCard</text></g></svg></div>
+<div class="info"><small>Développement web</small><h3>GiftCard</h3><p>J’ai créé GiftCard, un site web consacré aux cartes cadeaux.</p></div></article></div></section>
+<section id="profil"><small>02 &nbsp; / &nbsp; À propos</small><h2>Mon parcours<span>.</span></h2><p>Je suis étudiant en informatique et je maîtrise JavaScript et le langage C. Je travaille aussi avec Python et Java. Ce que j’aime dans les maths, c’est partir d’une règle simple et voir jusqu’où elle mène. Avec Automata, par exemple, je peux suivre chaque transition et comprendre pourquoi un mot est accepté.</p><div class="actions" id="links"></div></section>
+<section id="contact"><small>03 &nbsp; / &nbsp; Contact</small><h2>Me contacter<span>.</span></h2>
+<p>Une question sur mes projets ou une idée de collaboration ? Écris-moi !</p>
+<div class="actions"><a class="pill primary" href="mailto:ramyarfi32@gmail.com"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>ramyarfi32@gmail.com</a><a class="pill" href="https://www.instagram.com/arfi_ramy/" target="_blank" rel="noopener noreferrer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>@arfi_ramy</a></div><details style="margin-top:22px"><summary style="cursor:pointer;color:#d4c7fc">Afficher le QR code Instagram</summary><a href="https://www.instagram.com/arfi_ramy/" target="_blank" rel="noopener noreferrer" style="width:min(100%,290px);margin-top:16px"><img src="instagram.png" loading="lazy" alt="QR code Instagram de Ramy Arfi, @arfi_ramy" style="width:100%;height:auto"></a></details></section>
+</main><footer>© Ramy Arfi <a href="#accueil">Retour en haut ↑</a></footer>
+<dialog><form method="dialog"><button aria-label="Fermer">×</button></form><small>Démo illustrative · JavaScript</small><h3></h3><label></label><div id="result"></div><div id="repo"></div></dialog>
+<script src="app.js"></script><script src="scene.js"></script>
+</html>
